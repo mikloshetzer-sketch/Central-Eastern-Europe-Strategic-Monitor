@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 23:13 UTC",
+  "updated_at": "2026-12-31 04:37 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás. Az X API csak akkor aktív, ha az X_BEARER_TOKEN secret be van állítva.",
   "x_status": {
@@ -347,44 +347,49 @@
       "name_en": "Poland",
       "name_hu": "Lengyelország",
       "social_signal": {
-        "mentions": 16,
-        "negative": 2,
+        "mentions": 17,
+        "negative": 4,
         "positive": 1,
-        "index": 63,
+        "index": 75,
         "x_mentions": 0,
         "reddit_mentions": 0,
-        "mastodon_mentions": 16,
+        "mastodon_mentions": 17,
         "main_social_topic": "Biztonsági kockázat",
-        "reliable_sources": 3,
-        "geopolitical_score": 586,
+        "reliable_sources": 4,
+        "geopolitical_score": 657,
         "topics": [
           {
             "name": "Biztonsági kockázat",
-            "count": 7
+            "count": 8
           },
           {
             "name": "Ukrajna és Oroszország",
-            "count": 7
+            "count": 6
           },
           {
             "name": "EU / jogállamiság",
             "count": 2
+          },
+          {
+            "name": "Tiltakozás",
+            "count": 1
           }
         ],
         "source_status": "active",
         "source_counts": {
           "reddit": 0,
-          "mastodon": 16,
+          "mastodon": 17,
           "x": 0
         },
         "category_counts": {
-          "security": 7,
-          "ukraine_russia": 7,
+          "security": 8,
+          "protest": 1,
+          "ukraine_russia": 6,
           "eu_rule_of_law": 2
         },
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 640,
+        "quality_total": 716,
         "top_posts": [
           {
             "title": "",
@@ -564,6 +569,56 @@
           },
           {
             "title": "",
+            "text": "Want to know what Ukraine could have been like, were it not for decades (or longer, depending on how you look at it) of Russian interference & aggression? It could have been like this: https://www. dw.com/en/how-has-20-years-in- the-eu-changed-bulgaria-and-romania/a-80264754 # EU # NATO # WarsawPact # Bulgaria # Romania # Russia # Ukraine",
+            "url": "https://triangletoot.party/@jhv/117877802077934508",
+            "source": "mastodon",
+            "tag": "nato",
+            "seen_date": "Wed, 30 Dec 2026 23:15:17 +0000",
+            "matched_countries": [
+              "poland"
+            ],
+            "country_confidence": {
+              "poland": 4,
+              "romania": 1
+            },
+            "event_category": "security",
+            "event_category_label": "Biztonsági kockázat",
+            "event_categories": [
+              {
+                "category": "security",
+                "label": "Biztonsági kockázat",
+                "hits": 1,
+                "weight": 10
+              },
+              {
+                "category": "ukraine_russia",
+                "label": "Ukrajna és Oroszország",
+                "hits": 4,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "label": "Külső befolyás",
+                "hits": 1,
+                "weight": 7
+              },
+              {
+                "category": "eu_rule_of_law",
+                "label": "EU / jogállamiság",
+                "hits": 1,
+                "weight": 5
+              }
+            ],
+            "geopolitical_score": 65,
+            "quality_score": 70,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "Polish fighter jets intercept Russian aircraft over Baltic Sea # Ukraine # USA # UK # EU # Europe # Czechia # Poland # Lithuania # Latvia # Estonia # Germany # France # Austria # Hungary # Romania # Slovakia # Japan # Taiwan # Australia # Switzerland # Canada # Italy # Ireland # Netherlands # Finland # Sweden # Denmark # Iceland # Norway # Spain # Israel # N",
             "url": "https://social.kyiv.dcomm.net.ua/@September_UA/117854283181407612",
             "source": "mastodon",
@@ -619,49 +674,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Adnkronos - ultimoratop: Ucraina, Ft: \"Stallo in avvio negoziati Europa-Russia per richiesta inclusione anche Italia e Polonia, il Cremlino non vuole\" (Adnkronos) - Altri Paesi fra cui la Germania sollevano obiezioni a Mosca come luogo per l'inizio delle trattative Ukraine, Ft: \"Stalemate at the start of negotiations between Europe and Russia for the inclusi",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117875619420493199",
-            "source": "mastodon",
-            "tag": "poland",
-            "seen_date": "Wed, 30 Dec 2026 14:00:12 +0000",
-            "matched_countries": [
-              "poland"
-            ],
-            "country_confidence": {
-              "poland": 1
-            },
-            "event_category": "ukraine_russia",
-            "event_category_label": "Ukrajna és Oroszország",
-            "event_categories": [
-              {
-                "category": "ukraine_russia",
-                "label": "Ukrajna és Oroszország",
-                "hits": 4,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "label": "Külső befolyás",
-                "hits": 1,
-                "weight": 7
-              },
-              {
-                "category": "eu_rule_of_law",
-                "label": "EU / jogállamiság",
-                "hits": 1,
-                "weight": 5
-              }
-            ],
-            "geopolitical_score": 48,
-            "quality_score": 51,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -671,16 +683,16 @@
       "name_en": "Slovakia",
       "name_hu": "Szlovákia",
       "social_signal": {
-        "mentions": 9,
+        "mentions": 8,
         "negative": 0,
         "positive": 1,
-        "index": 52,
+        "index": 50,
         "x_mentions": 0,
         "reddit_mentions": 0,
-        "mastodon_mentions": 9,
+        "mastodon_mentions": 8,
         "main_social_topic": "Biztonsági kockázat",
         "reliable_sources": 5,
-        "geopolitical_score": 440,
+        "geopolitical_score": 432,
         "topics": [
           {
             "name": "Biztonsági kockázat",
@@ -692,23 +704,23 @@
           },
           {
             "name": "Belpolitikai feszültség",
-            "count": 2
+            "count": 1
           }
         ],
         "source_status": "active",
         "source_counts": {
           "reddit": 0,
-          "mastodon": 9,
+          "mastodon": 8,
           "x": 0
         },
         "category_counts": {
           "security": 5,
           "ukraine_russia": 2,
-          "government_crisis": 2
+          "government_crisis": 1
         },
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 477,
+        "quality_total": 466,
         "top_posts": [
           {
             "title": "",
@@ -1343,47 +1355,78 @@
       "name_en": "Romania",
       "name_hu": "Románia",
       "social_signal": {
-        "mentions": 1,
+        "mentions": 2,
         "negative": 0,
         "positive": 0,
-        "index": 6,
+        "index": 11,
         "x_mentions": 0,
         "reddit_mentions": 0,
-        "mastodon_mentions": 1,
+        "mastodon_mentions": 2,
         "main_social_topic": "Belpolitikai feszültség",
         "reliable_sources": 0,
-        "geopolitical_score": 8,
+        "geopolitical_score": 16,
         "topics": [
           {
             "name": "Belpolitikai feszültség",
-            "count": 1
+            "count": 2
           }
         ],
         "source_status": "active",
         "source_counts": {
           "reddit": 0,
-          "mastodon": 1,
+          "mastodon": 2,
           "x": 0
         },
         "category_counts": {
-          "government_crisis": 1
+          "government_crisis": 2
         },
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 11,
+        "quality_total": 22,
         "top_posts": [
           {
             "title": "",
             "text": "Funcționarii publici parlamentari ar putea rămâne fără pensiile speciale (proiect de lege # USR (#UniuneaSalvațiRomânia)). 🔗 https:// wp.me/p9KpFA-5U2Z # Știri # România # Economie",
-            "url": "https://mastodon.world/@G4Media/117877750426166754",
+            "url": "https://mastodon.world/@G4Media/117879055877670261",
             "source": "mastodon",
             "tag": "romania",
-            "seen_date": "Wed, 30 Dec 2026 23:02:08 +0000",
+            "seen_date": "Thu, 31 Dec 2026 04:34:08 +0000",
             "matched_countries": [
               "romania"
             ],
             "country_confidence": {
               "romania": 5
+            },
+            "event_category": "government_crisis",
+            "event_category_label": "Belpolitikai feszültség",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "label": "Belpolitikai feszültség",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 8,
+            "quality_score": 11,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "🏛️ Guvernul a aprobat modificarea Ordonanței 51/1998, cea care reglementează finanțarea nerambursabilă a proiectelor culturale: o singură perioadă de implementare, plăți din timp și un titlu separat în buget, din 2027. Articol complet pe site. # Culture # Romania # CultureFunding # Government https:// spectatorul.com/2026/12/31/reg uli-mai-simple-pentru-proi",
+            "url": "https://mastodon.social/@spectatorul/117878971334368558",
+            "source": "mastodon",
+            "tag": "romania",
+            "seen_date": "Thu, 31 Dec 2026 04:12:38 +0000",
+            "matched_countries": [
+              "romania"
+            ],
+            "country_confidence": {
+              "romania": 1
             },
             "event_category": "government_crisis",
             "event_category_label": "Belpolitikai feszültség",
@@ -1902,20 +1945,20 @@
       "name_en": "Lithuania",
       "name_hu": "Litvánia",
       "social_signal": {
-        "mentions": 8,
-        "negative": 5,
+        "mentions": 7,
+        "negative": 4,
         "positive": 1,
-        "index": 68,
+        "index": 64,
         "x_mentions": 0,
         "reddit_mentions": 0,
-        "mastodon_mentions": 8,
+        "mastodon_mentions": 7,
         "main_social_topic": "Biztonsági kockázat",
         "reliable_sources": 5,
-        "geopolitical_score": 443,
+        "geopolitical_score": 389,
         "topics": [
           {
             "name": "Biztonsági kockázat",
-            "count": 7
+            "count": 6
           },
           {
             "name": "Ukrajna és Oroszország",
@@ -1925,16 +1968,16 @@
         "source_status": "active",
         "source_counts": {
           "reddit": 0,
-          "mastodon": 8,
+          "mastodon": 7,
           "x": 0
         },
         "category_counts": {
           "ukraine_russia": 1,
-          "security": 7
+          "security": 6
         },
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 477,
+        "quality_total": 420,
         "top_posts": [
           {
             "title": "",
@@ -2062,11 +2105,11 @@
           },
           {
             "title": "",
-            "text": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist. https:// meduza.io/en/feature/2026/12/3 0/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just",
-            "url": "https://mastodon.social/@meduza_bot/117877638791588573",
+            "text": "📰 Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist. 🔗 https:// meduza.io/en/feature/2026/12/3 0/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-",
+            "url": "https://masto.ai/@ukraine/117878903018801296",
             "source": "mastodon",
-            "tag": "russia",
-            "seen_date": "Wed, 30 Dec 2026 22:33:45 +0000",
+            "tag": "ukraine",
+            "seen_date": "Thu, 31 Dec 2026 03:55:16 +0000",
             "matched_countries": [
               "lithuania"
             ],
@@ -2085,7 +2128,7 @@
               {
                 "category": "ukraine_russia",
                 "label": "Ukrajna és Oroszország",
-                "hits": 5,
+                "hits": 6,
                 "weight": 9
               },
               {
@@ -2095,53 +2138,10 @@
                 "weight": 7
               }
             ],
-            "geopolitical_score": 69,
-            "quality_score": 74,
+            "geopolitical_score": 78,
+            "quality_score": 83,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "📰 Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange 🔗 https:// meduza.io/en/news/2026/12/30/r ussia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange # News # RussianInvasion # RussianWar # Ukraine",
-            "url": "https://masto.ai/@ukraine/117877767115960946",
-            "source": "mastodon",
-            "tag": "ukraine",
-            "seen_date": "Wed, 30 Dec 2026 23:06:23 +0000",
-            "matched_countries": [
-              "lithuania"
-            ],
-            "country_confidence": {
-              "lithuania": 1
-            },
-            "event_category": "security",
-            "event_category_label": "Biztonsági kockázat",
-            "event_categories": [
-              {
-                "category": "security",
-                "label": "Biztonsági kockázat",
-                "hits": 1,
-                "weight": 10
-              },
-              {
-                "category": "ukraine_russia",
-                "label": "Ukrajna és Oroszország",
-                "hits": 4,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "label": "Külső befolyás",
-                "hits": 2,
-                "weight": 7
-              }
-            ],
-            "geopolitical_score": 63,
-            "quality_score": 66,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
@@ -2189,6 +2189,61 @@
             ],
             "geopolitical_score": 58,
             "quality_score": 63,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "🟡 Diplomatic Shift - NATO Member Rhetoric Change | 7/10 🇱🇹 🇷🇺 Lithuania signals potential for negotiations with Russia Lithuanian PM Mindaugas Sinkevičius stated that Europeans will eventually need to return to direct negotiations with Russia, as 'it is unlikely to expect its capitulation.' This signals a rhetorical shift in one of the EU's most anti-Russian",
+            "url": "https://social.vir.group/@analytics/117874160849047002",
+            "source": "mastodon",
+            "tag": "lithuania",
+            "seen_date": "Wed, 30 Dec 2026 07:49:16 +0000",
+            "matched_countries": [
+              "lithuania"
+            ],
+            "country_confidence": {
+              "lithuania": 2
+            },
+            "event_category": "security",
+            "event_category_label": "Biztonsági kockázat",
+            "event_categories": [
+              {
+                "category": "security",
+                "label": "Biztonsági kockázat",
+                "hits": 1,
+                "weight": 10
+              },
+              {
+                "category": "ukraine_russia",
+                "label": "Ukrajna és Oroszország",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "label": "Külső befolyás",
+                "hits": 1,
+                "weight": 7
+              },
+              {
+                "category": "eu_rule_of_law",
+                "label": "EU / jogállamiság",
+                "hits": 1,
+                "weight": 5
+              },
+              {
+                "category": "energy_economy",
+                "label": "Energia és gazdaság",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 48,
+            "quality_score": 53,
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 0,
@@ -2568,6 +2623,43 @@
     },
     {
       "title": "",
+      "text": "All the more reason for protest wave to continue in # Europe and present an alternative https://www. youtube.com/shorts/BhJj1cqDHWg My archive here https://www. nikolaskozloff.com/blog/tags/E uropean%20protests # spain # france # poland # italy # socialism # housing # sustainability # madrid # barcelona # anarchism",
+      "url": "https://journa.host/@nikolas/117877809102234689",
+      "source": "mastodon",
+      "tag": "poland",
+      "seen_date": "Wed, 30 Dec 2026 23:17:04 +0000",
+      "matched_countries": [
+        "poland"
+      ],
+      "country_confidence": {
+        "poland": 1
+      },
+      "event_category": "protest",
+      "event_category_label": "Tiltakozás",
+      "event_categories": [
+        {
+          "category": "protest",
+          "label": "Tiltakozás",
+          "hits": 1,
+          "weight": 7
+        },
+        {
+          "category": "eu_rule_of_law",
+          "label": "EU / jogállamiság",
+          "hits": 1,
+          "weight": 5
+        }
+      ],
+      "geopolitical_score": 15,
+      "quality_score": 18,
+      "source_reliability": 3,
+      "trusted_source_hint": false,
+      "engagement": 0,
+      "raw_engagement": 0,
+      "quality": "rss_filtered"
+    },
+    {
+      "title": "",
       "text": "Mais lorsqu'il s'agit de la Pologne, le discours change radicalement. Poutine a nié que le drone tombé sur notre territoire était russe et a directement accusé les autorités polonaises de mentir. » – Donald Tusk, Premier ministre polonais. # Poland # Russia # Finland # Putin # DonaldTusk",
       "url": "https://mastodon.social/@LThinkTank/117877194964831878",
       "source": "mastodon",
@@ -2925,37 +3017,6 @@
     },
     {
       "title": "",
-      "text": "Vláda je v menšinovom postavení, ale vždy, keď jej na tom záležalo, si dokázala zabezpečiť poslancov, aby umožnili otvorenie schôdze parlamentu, povedal Hrabko (správa PODCAST, VIDEO). Tón: : mierne pozitívny # slovakia # gdelt # hrabko # tasrTv https://www. teraz.sk/publicistika/hrabko-s kore-schvalenie-statneho-ro/1018710-clanok.html",
-      "url": "https://rockosbasilisk.com/@slovensko/117874207034612684",
-      "source": "mastodon",
-      "tag": "slovakia",
-      "seen_date": "Wed, 30 Dec 2026 08:01:01 +0000",
-      "matched_countries": [
-        "slovakia"
-      ],
-      "country_confidence": {
-        "slovakia": 2
-      },
-      "event_category": "government_crisis",
-      "event_category_label": "Belpolitikai feszültség",
-      "event_categories": [
-        {
-          "category": "government_crisis",
-          "label": "Belpolitikai feszültség",
-          "hits": 1,
-          "weight": 8
-        }
-      ],
-      "geopolitical_score": 8,
-      "quality_score": 11,
-      "source_reliability": 3,
-      "trusted_source_hint": false,
-      "engagement": 0,
-      "raw_engagement": 0,
-      "quality": "rss_filtered"
-    },
-    {
-      "title": "",
       "text": "Arriva says 2026 has been a year of growth and investment, with major contract wins, acquisitions and service expansions strengthening its European operations. Highlights included a €2bn bus contract in the # Netherlands , a 15-year rail contract in # Czechia and an acquisition in # Italy . New and restored services improved connections in Poland and Croatia",
       "url": "https://mastodonapp.uk/@CLondoner92/117877199855269344",
       "source": "mastodon",
@@ -3138,15 +3199,46 @@
     {
       "title": "",
       "text": "Funcționarii publici parlamentari ar putea rămâne fără pensiile speciale (proiect de lege # USR (#UniuneaSalvațiRomânia)). 🔗 https:// wp.me/p9KpFA-5U2Z # Știri # România # Economie",
-      "url": "https://mastodon.world/@G4Media/117877750426166754",
+      "url": "https://mastodon.world/@G4Media/117879055877670261",
       "source": "mastodon",
       "tag": "romania",
-      "seen_date": "Wed, 30 Dec 2026 23:02:08 +0000",
+      "seen_date": "Thu, 31 Dec 2026 04:34:08 +0000",
       "matched_countries": [
         "romania"
       ],
       "country_confidence": {
         "romania": 5
+      },
+      "event_category": "government_crisis",
+      "event_category_label": "Belpolitikai feszültség",
+      "event_categories": [
+        {
+          "category": "government_crisis",
+          "label": "Belpolitikai feszültség",
+          "hits": 1,
+          "weight": 8
+        }
+      ],
+      "geopolitical_score": 8,
+      "quality_score": 11,
+      "source_reliability": 3,
+      "trusted_source_hint": false,
+      "engagement": 0,
+      "raw_engagement": 0,
+      "quality": "rss_filtered"
+    },
+    {
+      "title": "",
+      "text": "🏛️ Guvernul a aprobat modificarea Ordonanței 51/1998, cea care reglementează finanțarea nerambursabilă a proiectelor culturale: o singură perioadă de implementare, plăți din timp și un titlu separat în buget, din 2027. Articol complet pe site. # Culture # Romania # CultureFunding # Government https:// spectatorul.com/2026/12/31/reg uli-mai-simple-pentru-proi",
+      "url": "https://mastodon.social/@spectatorul/117878971334368558",
+      "source": "mastodon",
+      "tag": "romania",
+      "seen_date": "Thu, 31 Dec 2026 04:12:38 +0000",
+      "matched_countries": [
+        "romania"
+      ],
+      "country_confidence": {
+        "romania": 1
       },
       "event_category": "government_crisis",
       "event_category_label": "Belpolitikai feszültség",
@@ -3783,6 +3875,56 @@
     },
     {
       "title": "",
+      "text": "Want to know what Ukraine could have been like, were it not for decades (or longer, depending on how you look at it) of Russian interference & aggression? It could have been like this: https://www. dw.com/en/how-has-20-years-in- the-eu-changed-bulgaria-and-romania/a-80264754 # EU # NATO # WarsawPact # Bulgaria # Romania # Russia # Ukraine",
+      "url": "https://triangletoot.party/@jhv/117877802077934508",
+      "source": "mastodon",
+      "tag": "nato",
+      "seen_date": "Wed, 30 Dec 2026 23:15:17 +0000",
+      "matched_countries": [
+        "poland"
+      ],
+      "country_confidence": {
+        "poland": 4,
+        "romania": 1
+      },
+      "event_category": "security",
+      "event_category_label": "Biztonsági kockázat",
+      "event_categories": [
+        {
+          "category": "security",
+          "label": "Biztonsági kockázat",
+          "hits": 1,
+          "weight": 10
+        },
+        {
+          "category": "ukraine_russia",
+          "label": "Ukrajna és Oroszország",
+          "hits": 4,
+          "weight": 9
+        },
+        {
+          "category": "foreign_influence",
+          "label": "Külső befolyás",
+          "hits": 1,
+          "weight": 7
+        },
+        {
+          "category": "eu_rule_of_law",
+          "label": "EU / jogállamiság",
+          "hits": 1,
+          "weight": 5
+        }
+      ],
+      "geopolitical_score": 65,
+      "quality_score": 70,
+      "source_reliability": 5,
+      "trusted_source_hint": true,
+      "engagement": 0,
+      "raw_engagement": 0,
+      "quality": "rss_filtered"
+    },
+    {
+      "title": "",
       "text": "Slovenskí europoslanci hodnotia smerovanie Únie rozdielne. Hovoria o ekonomike, reguláciách aj reformách. # EuropskyParlament # Slovensko # EU https:// m.facebook.com/noviny.sk/posts /pfbid0q9671RhBytL7YU3wKWpoz3D3HZrinSyEdsrefaUjL7Nv1XWZpL4MC8rEBuXZFkqLl",
       "url": "https://zpravobot.news/@novinysk/117877235613264867",
       "source": "mastodon",
@@ -3820,85 +3962,11 @@
     },
     {
       "title": "",
-      "text": "📰 Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange 🔗 https:// meduza.io/en/news/2026/12/30/r ussia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117877767115960946",
+      "text": "📰 Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist. 🔗 https:// meduza.io/en/feature/2026/12/3 0/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-",
+      "url": "https://masto.ai/@ukraine/117878903018801296",
       "source": "mastodon",
       "tag": "ukraine",
-      "seen_date": "Wed, 30 Dec 2026 23:06:23 +0000",
-      "matched_countries": [
-        "lithuania"
-      ],
-      "country_confidence": {
-        "lithuania": 1
-      },
-      "event_category": "security",
-      "event_category_label": "Biztonsági kockázat",
-      "event_categories": [
-        {
-          "category": "security",
-          "label": "Biztonsági kockázat",
-          "hits": 1,
-          "weight": 10
-        },
-        {
-          "category": "ukraine_russia",
-          "label": "Ukrajna és Oroszország",
-          "hits": 4,
-          "weight": 9
-        },
-        {
-          "category": "foreign_influence",
-          "label": "Külső befolyás",
-          "hits": 2,
-          "weight": 7
-        }
-      ],
-      "geopolitical_score": 63,
-      "quality_score": 66,
-      "source_reliability": 3,
-      "trusted_source_hint": false,
-      "engagement": 0,
-      "raw_engagement": 0,
-      "quality": "rss_filtered"
-    },
-    {
-      "title": "",
-      "text": "Запорізька АЕС знову отримує живлення з мережі після другого за добу відключення 30 грудня окупована Запорізька АЕС відновила зовнішнє живлення після другого за добу відключення від мережі. Станція знову отримує електроенергію з української енергосистеми. Лінію електропередачі «Феросплавна-1» ввімкнули о 18:34. Про це повідомила компанія «Енергоатом» в офіці",
-      "url": "https://zn.ua/ukr/energetics/zaporizka-aes-znovu-otrimuje-zhivlennja-z-merezhi-pislja-druhoho-za-dobu-vidkljuchennja.html",
-      "source": "mastodon",
-      "tag": "ukraine",
-      "seen_date": "Wed, 30 Dec 2026 23:00:00 +0000",
-      "matched_countries": [
-        "poland"
-      ],
-      "country_confidence": {
-        "poland": 1
-      },
-      "event_category": "ukraine_russia",
-      "event_category_label": "Ukrajna és Oroszország",
-      "event_categories": [
-        {
-          "category": "ukraine_russia",
-          "label": "Ukrajna és Oroszország",
-          "hits": 1,
-          "weight": 9
-        }
-      ],
-      "geopolitical_score": 9,
-      "quality_score": 12,
-      "source_reliability": 3,
-      "trusted_source_hint": false,
-      "engagement": 0,
-      "raw_engagement": 0,
-      "quality": "rss_filtered"
-    },
-    {
-      "title": "",
-      "text": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist. https:// meduza.io/en/feature/2026/12/3 0/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just",
-      "url": "https://mastodon.social/@meduza_bot/117877638791588573",
-      "source": "mastodon",
-      "tag": "russia",
-      "seen_date": "Wed, 30 Dec 2026 22:33:45 +0000",
+      "seen_date": "Thu, 31 Dec 2026 03:55:16 +0000",
       "matched_countries": [
         "lithuania"
       ],
@@ -3917,7 +3985,7 @@
         {
           "category": "ukraine_russia",
           "label": "Ukrajna és Oroszország",
-          "hits": 5,
+          "hits": 6,
           "weight": 9
         },
         {
@@ -3927,8 +3995,8 @@
           "weight": 7
         }
       ],
-      "geopolitical_score": 69,
-      "quality_score": 74,
+      "geopolitical_score": 78,
+      "quality_score": 83,
       "source_reliability": 5,
       "trusted_source_hint": true,
       "engagement": 0,
